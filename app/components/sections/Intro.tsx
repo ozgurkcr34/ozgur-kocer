@@ -18,7 +18,7 @@ export default function Intro() {
       >
         {/* Diagonal clip: left edge angles in, creating editorial cut */}
         <div
-          className="absolute inset-0 overflow-hidden"
+          className="absolute inset-0 overflow-hidden bg-[#1a1916]"
           style={{ clipPath: 'polygon(12% 0%, 100% 0%, 100% 100%, 0% 100%)' }}
         >
           <Image
@@ -47,12 +47,6 @@ export default function Intro() {
               background:
                 'linear-gradient(to bottom, #1a1916 0%, transparent 18%, transparent 80%, #1a1916 100%)',
             }}
-          />
-
-          {/* Cobalt accent line on diagonal edge */}
-          <div
-            className="absolute top-0 bottom-0 w-px bg-cobalt opacity-30"
-            style={{ left: '12%' }}
           />
         </div>
 
